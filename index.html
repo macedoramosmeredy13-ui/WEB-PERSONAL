@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Perfil Personal - Meredy Macedo Ramos</title>
+
+    <!-- CSS -->
+    <style>
+
+        /* Diseño general de la pagina */
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #dbeafe;
+            padding: 30px;
+        }
+
+        /* Contenedor principal */
+        .contenedor {
+            background-color: white;
+            padding: 25px;
+            border-radius: 15px;
+            width: 70%;
+            margin: auto;
+        }
+
+        /* Titulo principal */
+        h1 {
+            color: #0f172a;
+            text-align: center;
+        }
+
+        /* Subtitulos */
+        h2 {
+            color: #4c1d95;
+        }
+
+        /* Parrafos */
+        p {
+            color: #333;
+            line-height: 1.6;
+        }
+
+        /* Listas */
+        ul {
+            background-color: #bfdbfe;
+            padding: 15px;
+            border-radius: 10px;
+        }
+
+        /* Elementos de lista */
+        li {
+            margin-bottom: 10px;
+        }
+
+        /* Boton */
+        button {
+            background-color: #1e3a8a;
+            color: white;
+            padding: 12px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+
+        /* Efecto al pasar el mouse */
+        button:hover {
+            background-color: #2563eb;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <div class="contenedor">
+
+        <!-- TITULO -->
+        <h1>Meredy Macedo Ramos</h1>
+
+        <!-- PRESENTACION -->
+        <p id="texto">
+            Soy estudiante de la carrera de Derecho en la Universidad Científica del Sur
+            y actualmente curso el noveno ciclo de la carrera.
+        </p>
+
+        <!-- HABILIDADES -->
+        <h2>Habilidades Blandas</h2>
+
+        <ul>
+            <li>Persona proactiva</li>
+            <li>Disciplinada</li>
+            <li>Trabajo bajo presión</li>
+        </ul>
+
+        <!-- EXPERIENCIA -->
+        <h2>Experiencia Laboral</h2>
+
+        <ul>
+            <li>SECIGRA en el Ministerio de Justicia</li>
+            <li>Prácticas en el Poder Judicial en Juzgado de Paz Letrado</li>
+        </ul>
+
+        <!-- CONTACTO -->
+        <h2>Información de Contacto</h2>
+
+        <p>
+            <strong>Teléfono:</strong> 906 821 377
+        </p>
+
+        <p>
+            <strong>Correo electrónico:</strong>
+            macedoramosmeredy13@gmail.com
+        </p>
+
+        <br>
+
+        <!-- BOTON -->
+        <button onclick="cambiarTexto()">
+            Ver más sobre mí
+        </button>
+
+    </div>
+
+    <!-- JAVASCRIPT -->
+    <script>
+
+        function cambiarTexto() {
+
+            document.getElementById("texto").innerHTML =
+                "Me considero una persona con habilidades blandas, comunicación asertiva y disciplina en mis labores. Asimismo, trabajo bajo presión y me adapto a diversos ambientes laborales.";
+
+        }
+
+    </script>
+
+</body>
+
+</html>
+
+
